@@ -1,9 +1,8 @@
 import 'dart:async';
-
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:happyspace/controller/auth_controller.dart';
 import 'package:happyspace/page/auth/choose_user.dart';
-
 import 'package:responsive_sizer/responsive_sizer.dart';
 
 class SplashScreen extends StatefulWidget {
@@ -18,31 +17,26 @@ class _SplashScreenState extends State<SplashScreen> {
   void initState() {
     super.initState();
 
-    Timer(Duration(seconds: 2), () async {
-      // currentUser.id == ''
-      //     ? Get.offAll(LoginPage())
-      //     : await Get.find<AuthController>().checkEmailVarification() == false
-      //         ? Get.offAll(EmailVerify())
-      //         : Get.offAll(UserDrawer());
-      Get.offAll(ChooseUser());
+    Timer(const Duration(seconds: 2), () async {
+      final auth = AuthController.to;
+
+      if (auth.currentUser == null) {
+        Get.offAll(const ChooseUser());
+      } else {
+        await auth.handleAuthState();
+      }
     });
   }
 
   @override
   Widget build(BuildContext context) {
-    return Stack(
-      children: [
-        Positioned.fill(
-            child: Image.asset(
-          'assets/images/sp.png',
-          height: 100.h,
-          width: 100.w,
-          fit: BoxFit.cover,
-        )
-            // 'assets/images/img3.jpg'
-            ),
-      
-      ],
+    return Scaffold(
+      body: Image.asset(
+        'assets/images/sp.png',
+        height: 100.h,
+        width: 100.w,
+        fit: BoxFit.cover,
+      ),
     );
   }
 }

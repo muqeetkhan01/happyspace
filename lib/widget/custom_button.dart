@@ -54,7 +54,7 @@ Widget gradientButton(
         child: icon
             ? Row(
                 children: [
-                  Spacer(),
+                  const Spacer(),
                   add
                       ? Image.asset("assets/icons/add.png", height: 2.4.h)
                       : Image.asset(
@@ -69,7 +69,7 @@ Widget gradientButton(
                           fontSize: font == 0 ? 17.sp : font.sp,
                           fontWeight: FontWeight.w600,
                           color: txtColor)),
-                  Spacer(),
+                  const Spacer(),
                 ],
               )
             : Center(

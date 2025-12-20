@@ -1,16 +1,18 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:get/get_connect/http/src/utils/utils.dart';
+import 'package:image_picker/image_picker.dart';
 import 'package:happyspace/config/colors.dart';
+import 'package:happyspace/controller/auth_controller.dart';
 import 'package:happyspace/page/auth/login_page.dart';
 import 'package:happyspace/page/auth/verification_page.dart';
-import 'package:happyspace/page/service_provider/vendor_home.dart';
-import 'package:happyspace/page/user/drawer_screen.dart';
 import 'package:happyspace/widget/custom_button.dart';
 import 'package:happyspace/widget/ontap.dart';
 import 'package:happyspace/widget/txt_field.dart';
 import 'package:happyspace/widget/txt_widget.dart';
 import 'package:responsive_sizer/responsive_sizer.dart';
+
 class SingupPage extends StatefulWidget {
   const SingupPage({super.key});
 
@@ -19,203 +21,245 @@ class SingupPage extends StatefulWidget {
 }
 
 class _SingupPageState extends State<SingupPage> {
+  final AuthController auth = AuthController.to;
+
+  final nameController = TextEditingController();
+  final emailController = TextEditingController();
+  final phoneController = TextEditingController();
+  final addressController = TextEditingController();
+  final experienceController = TextEditingController();
+  final passwordController = TextEditingController();
+  final confirmPasswordController = TextEditingController();
+
+  File? pickedImage;
+
+  // --------------------------------------------------
+  // IMAGE PICKER
+  // --------------------------------------------------
+  Future<void> pickImage() async {
+    final picker = ImagePicker();
+    final res = await picker.pickImage(
+      source: ImageSource.gallery,
+      imageQuality: 75,
+    );
+
+    if (res != null) {
+      setState(() {
+        pickedImage = File(res.path);
+      });
+    }
+  }
+
+  // --------------------------------------------------
+  // VALIDATION
+  // --------------------------------------------------
+  bool _validate() {
+    if (nameController.text.trim().isEmpty) {
+      _error("Name is required");
+      return false;
+    }
+
+    if (emailController.text.trim().isEmpty ||
+        !emailController.text.contains("@")) {
+      _error("Enter a valid email");
+      return false;
+    }
+
+    if (phoneController.text.trim().isEmpty) {
+      _error("Phone number is required");
+      return false;
+    }
+
+    if (addressController.text.trim().isEmpty) {
+      _error("Address is required");
+      return false;
+    }
+
+    if (userType == 2 && experienceController.text.trim().isEmpty) {
+      _error("Experience is required");
+      return false;
+    }
+
+    if (passwordController.text.length < 6) {
+      _error("Password must be at least 6 characters");
+      return false;
+    }
+
+    if (passwordController.text != confirmPasswordController.text) {
+      _error("Passwords do not match");
+      return false;
+    }
+
+    return true;
+  }
+
+  void _error(String msg) {
+    Get.snackbar(
+      "Error",
+      msg,
+      backgroundColor: Colors.red,
+      colorText: Colors.white,
+      snackPosition: SnackPosition.BOTTOM,
+    );
+  }
+
+  // --------------------------------------------------
+  // SIGNUP
+  // --------------------------------------------------
+  Future<void> _signup() async {
+    if (!_validate()) return;
+    if (auth.isLoading.value) return;
+
+    final success = await auth.signup(
+      name: nameController.text.trim(),
+      email: emailController.text.trim(),
+      phone: phoneController.text.trim(),
+      address: addressController.text.trim(),
+      password: passwordController.text,
+      imageFile: pickedImage,
+    );
+
+    if (success == true) {
+      Get.to(const VerificationPage());
+    }
+  }
+
+  // --------------------------------------------------
+  // UI
+  // --------------------------------------------------
   @override
   Widget build(BuildContext context) {
-    return  Scaffold(
+    return Scaffold(
       backgroundColor: Colors.white,
       body: SingleChildScrollView(
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Image.asset("assets/icons/shape.png"),
             SizedBox(height: 3.h),
-                       Center(
-                         child: Image.asset("assets/icons/logo.png",
-                         height: 4.7.h,
-                         ),
-                       ),
-            SizedBox(height: 4.h),
-            Center(
-              child: text_widget("Lets Get Started",
+            Image.asset("assets/icons/logo.png", height: 4.7.h),
+            SizedBox(height: 2.h),
+            text_widget(
+              "Lets Get Started",
               fontSize: 20.sp,
               fontWeight: FontWeight.bold,
-              textAlign: TextAlign.center,
-              color: Colors.black,
-              ),
             ),
             SizedBox(height: 2.h),
-            Center(
-              child: text_widget("Create An Account Of Direct Task",
+            text_widget(
+              "Create An Account Of Direct Task",
               fontSize: 14.sp,
-              fontWeight: FontWeight.w400,
-              textAlign: TextAlign.center,
               color: Colors.black54,
+            ),
+            SizedBox(height: 3.h),
+            GestureDetector(
+              onTap: pickImage,
+              child: CircleAvatar(
+                radius: 5.h,
+                backgroundColor: Colors.grey.shade200,
+                backgroundImage:
+                    pickedImage != null ? FileImage(pickedImage!) : null,
+                child: pickedImage == null
+                    ? Icon(Icons.camera_alt, size: 3.h, color: Colors.grey)
+                    : null,
               ),
-            ),  
-            SizedBox(height: 6.h),
+            ),
+            SizedBox(height: 1.h),
             Padding(
-              padding: const EdgeInsets.symmetric(horizontal:22.0),
+              padding: const EdgeInsets.symmetric(horizontal: 22),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                   text_widget("Name",
-                                            fontSize: 14.sp,
-                                            fontWeight: FontWeight.w500,
-                                            color: Colors.black),
-                                        SizedBox(height: 0.8.h),
-                                        textFieldWithPrefixSuffuxIconAndHintText(
-                                          "John Doe",
-                                          radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          bColor: Colors.transparent,
-                                          fillColor: Color(0xffF8F8F8),
-                                        ),
-                                        SizedBox(height: 2.h),
-                                         text_widget("Email",
-                                            fontSize: 14.sp,
-                                            fontWeight: FontWeight.w500,
-                                            color: Colors.black),
-                                        SizedBox(height: 0.8.h),
-                                        textFieldWithPrefixSuffuxIconAndHintText(
-                                          "Johndeogh@gmail.com",
-                                          radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          bColor: Colors.transparent,
-                                          fillColor: Color(0xffF8F8F8),
-                                        ),
-                                          SizedBox(height: 2.h),
-                                         text_widget("Phone",
-                                            fontSize: 14.sp,
-                                            fontWeight: FontWeight.w500,
-                                            color: Colors.black),
-                                        SizedBox(height: 0.8.h),
-                                        textFieldWithPrefixSuffuxIconAndHintText(
-                                          "+1 215 5645646",
-                                          radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          bColor: Colors.transparent,
-                                          fillColor: Color(0xffF8F8F8),
-                                        ),
-                                         SizedBox(height: 2.h),
-                                         text_widget("Address",
-                                            fontSize: 14.sp,
-                                            fontWeight: FontWeight.w500,
-                                            color: Colors.black),
-                                        SizedBox(height: 0.8.h),
-                                        textFieldWithPrefixSuffuxIconAndHintText(
-                                          "New York",
-                                          radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          bColor: Colors.transparent,
-                                          fillColor: Color(0xffF8F8F8),
-                                        ),
-                                        userType==2?Column(
-                                          crossAxisAlignment: CrossAxisAlignment.start,
-                                          children: [
-                                            SizedBox(height: 2.h),
-                                         text_widget("Experience",
-                                            fontSize: 14.sp,
-                                            fontWeight: FontWeight.w500,
-                                            color: Colors.black),
-                                        SizedBox(height: 0.8.h),
-                                        textFieldWithPrefixSuffuxIconAndHintText(
-                                          "3 Years",
-                                          radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          bColor: Colors.transparent,
-                                          fillColor: Color(0xffF8F8F8),
-                                        ),
-                                          ],
-                                        ):SizedBox(),
-                                        SizedBox(height: 2.h),
-                                         text_widget("Password",
-                                            fontSize: 14.sp,
-                                            fontWeight: FontWeight.w500,
-                                            color: Colors.black),
-                                        SizedBox(height: 0.8.h),
-                                        textFieldWithPrefixSuffuxIconAndHintText(
-                                          "Email password...",
-                                          radius: 12,
-                                          obsecure: true,
-                                          isSuffix: true,
-                                          hintColor: Color(0xff6B6B6B),
-                                          // controller: _.email,
-                                          // color: ,
-                                          fillColor: Color(0xffF8F8F8),
-                                        ),
-                                         SizedBox(height: 2.h),
-                                         text_widget("Confirm Password",
-                                            fontSize: 14.sp,
-                                            fontWeight: FontWeight.w500,
-                                            color: Colors.black),
-                                        SizedBox(height: 0.8.h),
-                                        textFieldWithPrefixSuffuxIconAndHintText(
-                                          "Email confirm password...",
-                                          radius: 12,
-                                          obsecure: true,
-                                          isSuffix: true,
-                                          hintColor: Color(0xff6B6B6B),
-                                          // controller: _.email,
-                                          // color: ,
-                                          fillColor: Color(0xffF8F8F8),
-                                        ),
-                                        SizedBox(height: 2.h),
-                                       
+                  _label("Name"),
+                  _field("John Doe", nameController),
+                  _gap(),
+                  _label("Email"),
+                  _field("email@gmail.com", emailController),
+                  _gap(),
+                  _label("Phone"),
+                  _field("+1 234 567890", phoneController),
+                  _gap(),
+                  _label("Address"),
+                  _field("New York", addressController),
+                  if (userType == 2) ...[
+                    _gap(),
+                    _label("Experience"),
+                    _field("3 Years", experienceController),
+                  ],
+                  _gap(),
+                  _label("Password"),
+                  _field("Password", passwordController, obscure: true),
+                  _gap(),
+                  _label("Confirm Password"),
+                  _field("Confirm Password", confirmPasswordController,
+                      obscure: true),
+                  SizedBox(height: 8.h),
+                  Obx(() {
+                    final loading = auth.isLoading.value;
 
-  SizedBox(height: 11.h),
-
-                                        gradientButton("Sign Up",
-                                            font: 16, txtColor: MyColors.white,
-                                            ontap: () {
-                                         Get.to(VerificationPage());
-                                         
-                                        },
-                                            width: 90,
-                                            height: 5.5,
-                                            radius: BorderRadius.circular(40),
-                                            isColor: true,
-                                            clr: MyColors.primary),
-                                        SizedBox(height: 7.h),
-
-                                        Row(
-                                          children: [
-                                            Spacer(),
-                                            onPress(
-                                              ontap: (){
-                                                Get.to(LoginPage());
-                                              },
-                                              child: text_widget("Don't have an account? ",
-                                                fontSize: 14.sp,
-                                                fontWeight: FontWeight.w500,
-                                                color: Colors.black,
-                                              ),
-                                            ),
-                                            
-                                            onPress(
-                                              ontap: (){
-                                                Get.to(LoginPage());
-                                              },
-                                              child: text_widget(" Singup",
-                                                fontSize: 14.sp,
-                                                fontWeight: FontWeight.w500,
-                                                color: MyColors.primary,
-                                              ),
-                                            ),
-                                            Spacer(),
-
-                                          ],
-                                        ),
-                                        SizedBox(height: 13.h),
-                                        
-
+                    return AbsorbPointer(
+                      absorbing: loading,
+                      child: gradientButton(
+                        loading ? "Creating Account..." : "Sign Up",
+                        font: 16,
+                        txtColor: MyColors.white,
+                        ontap: _signup,
+                        width: 90,
+                        height: 5.5,
+                        radius: BorderRadius.circular(40),
+                        isColor: true,
+                        clr: MyColors.primary,
+                      ),
+                    );
+                  }),
+                  SizedBox(height: 6.h),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      text_widget("Already have an account? "),
+                      onPress(
+                        ontap: () => Get.to(const LoginPage()),
+                        child: text_widget(
+                          "Login",
+                          color: MyColors.primary,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ],
+                  ),
+                  SizedBox(height: 5.h),
                 ],
               ),
-            )
-
-
+            ),
           ],
         ),
       ),
     );
   }
+
+  // --------------------------------------------------
+  // HELPERS
+  // --------------------------------------------------
+  Widget _label(String text) => Padding(
+        padding: const EdgeInsets.only(bottom: 6),
+        child: text_widget(
+          text,
+          fontSize: 14.sp,
+          fontWeight: FontWeight.w500,
+        ),
+      );
+
+  Widget _field(String hint, TextEditingController controller,
+      {bool obscure = false}) {
+    return textFieldWithPrefixSuffuxIconAndHintText(
+      hint,
+      controller: controller,
+      radius: 12,
+      obsecure: obscure,
+      isSuffix: obscure,
+      fillColor: const Color(0xffF8F8F8),
+      bColor: Colors.transparent,
+      hintColor: const Color(0xff6B6B6B),
+    );
+  }
+
+  Widget _gap() => SizedBox(height: 2.h);
 }

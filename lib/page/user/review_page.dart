@@ -33,7 +33,7 @@ class _ReviewPageState extends State<ReviewPage> {
               child: Container(
                 width: 87.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffFAFAFA),
+                  color: const Color(0xffFAFAFA),
                   borderRadius: BorderRadius.circular(14),
                 ),
                 child: Column(
@@ -46,7 +46,7 @@ class _ReviewPageState extends State<ReviewPage> {
                       fontWeight: FontWeight.bold,
                     ),
                     SizedBox(height: 1.3.h),
-                    Divider(thickness: 0.7),
+                    const Divider(thickness: 0.7),
                     SizedBox(height: 2.3.h),
                     Center(
                       child: Image.asset("assets/icons/dpp.png", height: 9.h),
@@ -64,13 +64,13 @@ class _ReviewPageState extends State<ReviewPage> {
                       child: text_widget(
                         "Rate  the care provided Sunday, Jan 9",
                         fontSize: 13.6.sp,
-                        color: Color(0xff838E9D),
+                        color: const Color(0xff838E9D),
                       ),
                     ),
                     SizedBox(height: 3.h),
                     Row(
                       children: [
-                        Spacer(),
+                        const Spacer(),
                         RatingStars(
                           axis: Axis.horizontal,
                           value: value,
@@ -88,7 +88,7 @@ class _ReviewPageState extends State<ReviewPage> {
                           starSpacing: 5,
                           maxValueVisibility: false,
                           valueLabelVisibility: false,
-                          animationDuration: Duration(milliseconds: 1000),
+                          animationDuration: const Duration(milliseconds: 1000),
                           // starBuilder: (index, color) {
                           //   return Icon(
                           //     Icons.star,
@@ -102,10 +102,10 @@ class _ReviewPageState extends State<ReviewPage> {
                           ),
                           valueLabelMargin: const EdgeInsets.only(right: 8),
                           starOffColor: const Color(0xffe7e8ea),
-                          starColor: Color(0xffFFD040),
+                          starColor: const Color(0xffFFD040),
                           angle: 0,
                         ),
-                        Spacer(),
+                        const Spacer(),
                       ],
                     ),
                     SizedBox(height: 3.h),
@@ -126,7 +126,7 @@ class _ReviewPageState extends State<ReviewPage> {
                         line: 6,
                         bColor: Colors.transparent,
                         radius: 12,
-                        hintColor: Color(0xff6B6B6B),
+                        hintColor: const Color(0xff6B6B6B),
                         fillColor: Colors.white,
                       ),
                     ),

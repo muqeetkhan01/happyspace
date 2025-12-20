@@ -97,7 +97,7 @@ class _ChatScreenViewState extends State<ChatScreenView> {
                 pColor: MyColors.primary,
               ),
             ),
-            SizedBox(
+            const SizedBox(
               width: 10,
             ),
             // Icon(Remix.send_plane_2_fill,size: 4.h,color: MyColors.primary,)
@@ -195,19 +195,19 @@ class ChatScreen extends StatelessWidget {
                               : CrossAxisAlignment.start,
                           children: [
                             Container(
-                              margin: EdgeInsets.symmetric(vertical: 6),
-                              padding: EdgeInsets.all(12),
+                              margin: const EdgeInsets.symmetric(vertical: 6),
+                              padding: const EdgeInsets.all(12),
                               decoration: BoxDecoration(
                                 color:isBot? MyColors.primary:Colors.transparent,
                                 border: Border.all(
                                   color: Colors.grey.shade300
                                 ),
-                                borderRadius:isBot? BorderRadius.only(
+                                borderRadius:isBot? const BorderRadius.only(
                                   topLeft: Radius.circular(22),
                                   topRight: Radius.circular(22),
                                   bottomLeft: Radius.circular(22),
                                   // bottomRight: Radius.circular(12),
-                                  ):BorderRadius.only(
+                                  ):const BorderRadius.only(
                                   topLeft: Radius.circular(22),
                                   topRight: Radius.circular(22),
                                   // bottomLeft: Radius.circular(22),
@@ -332,7 +332,7 @@ class _ChatScreenView1State extends State<ChatScreenView1> {
                 pColor: MyColors.primary,
               ),
             ),
-            SizedBox(
+            const SizedBox(
               width: 10,
             ),
             // Icon(Remix.send_plane_2_fill,size: 4.h,color: MyColors.primary,)
@@ -351,14 +351,14 @@ class _ChatScreenView1State extends State<ChatScreenView1> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SizedBox(height: 3.h),
-     widget.isBot==false?SizedBox():     Container(
+     widget.isBot==false?const SizedBox():     Container(
             width: Get.width,
-            margin: EdgeInsets.only(left: 22,right: 22),
+            margin: const EdgeInsets.only(left: 22,right: 22),
             decoration: BoxDecoration(
               border: Border.all(
                 color: MyColors.primary,
               ),
-              color: Color(0xffF8F8F8),
+              color: const Color(0xffF8F8F8),
               borderRadius: BorderRadius.circular(12),
             ),
             child: Padding(

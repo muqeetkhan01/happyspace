@@ -1,12 +1,9 @@
 
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:get/get_connect/http/src/utils/utils.dart';
 import 'package:happyspace/config/colors.dart';
-import 'package:happyspace/page/auth/singup_page.dart';
 import 'package:happyspace/widget/custom_button.dart';
 import 'package:happyspace/widget/diamond.dart';
-import 'package:happyspace/widget/ontap.dart';
 import 'package:happyspace/widget/pop.dart';
 import 'package:happyspace/widget/txt_field.dart';
 import 'package:happyspace/widget/txt_widget.dart';
@@ -85,10 +82,10 @@ class _ChangePasswordState extends State<ChangePassword> {
                                           bColor: Colors.transparent,
 
                                           isSuffix: true,
-                                          hintColor: Color(0xff6B6B6B),
+                                          hintColor: const Color(0xff6B6B6B),
                                           // controller: _.email,
                                           // color: ,
-                                          fillColor: Color(0xffF8F8F8),
+                                          fillColor: const Color(0xffF8F8F8),
                                         ),
                                         SizedBox(height: 2.h),
                                            text_widget("Confirm Password",
@@ -103,10 +100,10 @@ class _ChangePasswordState extends State<ChangePassword> {
                                           bColor: Colors.transparent,
 
                                           isSuffix: true,
-                                          hintColor: Color(0xff6B6B6B),
+                                          hintColor: const Color(0xff6B6B6B),
                                           // controller: _.email,
                                           // color: ,
-                                          fillColor: Color(0xffF8F8F8),
+                                          fillColor: const Color(0xffF8F8F8),
                                         ),
                                    
 
@@ -115,7 +112,7 @@ class _ChangePasswordState extends State<ChangePassword> {
                                         gradientButton("Change Password",
                                             font: 16, txtColor: MyColors.white,
                                             ontap: () {
-                                              Get.to(ChangePage());
+                                              Get.to(const ChangePage());
                                          
                                         },
                                             width: 90,

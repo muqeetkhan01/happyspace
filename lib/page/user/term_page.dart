@@ -13,7 +13,7 @@ class TermsConditionPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xffFFFFFF),
+      backgroundColor: const Color(0xffFFFFFF),
                        appBar: AppBar(
           foregroundColor: Colors.white,
           surfaceTintColor: Colors.white,
@@ -30,13 +30,13 @@ class TermsConditionPage extends StatelessWidget {
                   Get.back();
                 },
               ),
-              Spacer(),
+              const Spacer(),
               text_widget(
             'Terms and condition',
                 fontSize: 19.5.sp,
                 fontWeight: FontWeight.w600,
               ),
-              Spacer(),
+              const Spacer(),
               //  PopupMenuButton<String>(
               //       color: MyColors.white,
               //       offset: Offset(2, 40),
@@ -69,11 +69,11 @@ class TermsConditionPage extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-                text_widget("'Lorem Ipsum is simply dummy text of the printing and \ntypesetting industry. Lorem Ipsum has been the industry\'s \nstandard dummy text ever since the 1500s, when an unknown \nprinter took a galley of type and scrambled it to make a type \nspecimen book. It has survived not only five centuries'",
+                text_widget("'Lorem Ipsum is simply dummy text of the printing and \ntypesetting industry. Lorem Ipsum has been the industry's \nstandard dummy text ever since the 1500s, when an unknown \nprinter took a galley of type and scrambled it to make a type \nspecimen book. It has survived not only five centuries'",
                                   fontSize: 14.sp,
                                 fontWeight: FontWeight.w400,
                                 textAlign: TextAlign.start,
-                                color: Color(0xff696969)),
+                                color: const Color(0xff696969)),
                                 SizedBox(
                   height: 2.h,
                 ),
@@ -81,7 +81,7 @@ class TermsConditionPage extends StatelessWidget {
                                   fontSize: 14.sp,
                                 fontWeight: FontWeight.w400,
                                 textAlign: TextAlign.start,
-                                color: Color(0xff696969)),
+                                color: const Color(0xff696969)),
                                 SizedBox(
                                   height: 4.h,
                                 ),
@@ -92,7 +92,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -100,7 +100,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ),
                                 SizedBox(
@@ -113,7 +113,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -121,7 +121,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ),
                                 SizedBox(
@@ -134,7 +134,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -142,7 +142,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ),
                                 SizedBox(
@@ -155,7 +155,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -163,7 +163,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ),
                                 SizedBox(
@@ -176,7 +176,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -184,7 +184,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ),
                                 SizedBox(
@@ -197,7 +197,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -205,7 +205,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ),
                                 SizedBox(
@@ -218,7 +218,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -226,7 +226,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ),
                                 SizedBox(
@@ -239,7 +239,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -247,7 +247,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ),
                                 SizedBox(
@@ -260,7 +260,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 14.sp,
                                     fontWeight: FontWeight.bold,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xffFB0202)),
+                                    color: const Color(0xffFB0202)),
                                     SizedBox(
                                       width: 2.w,
                                     ),
@@ -268,7 +268,7 @@ class TermsConditionPage extends StatelessWidget {
                                       fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                     textAlign: TextAlign.start,
-                                    color: Color(0xff696969)),
+                                    color: const Color(0xff696969)),
                                   ],
                                 ), 
           ],

@@ -13,7 +13,7 @@ class CompleteWorkPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return  Scaffold(
-      backgroundColor: Color(0xffFFFFFF),
+      backgroundColor: const Color(0xffFFFFFF),
        appBar: AppBar(
           foregroundColor: Colors.white,
           surfaceTintColor: Colors.white,
@@ -30,13 +30,13 @@ class CompleteWorkPage extends StatelessWidget {
                   Get.back();
                 },
               ),
-              Spacer(),
+              const Spacer(),
               text_widget(
                 "Completed Work",
                 fontSize: 19.5.sp,
                 fontWeight: FontWeight.w600,
               ),
-              Spacer(),
+              const Spacer(),
               //  PopupMenuButton<String>(
               //       color: MyColors.white,
               //       offset: Offset(2, 40),
@@ -78,7 +78,7 @@ class CompleteWorkPage extends StatelessWidget {
               height: 8.h,
               width: 88.w,
               decoration: BoxDecoration(
-                color: Color(0xffF8F8F8),
+                color: const Color(0xffF8F8F8),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Row(
@@ -89,28 +89,28 @@ class CompleteWorkPage extends StatelessWidget {
                       text_widget('Irene foks',
                               fontSize: 15.sp,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xff23496B)),
+                            color: const Color(0xff23496B)),
                             Row(
                               children: [
                                 text_widget('Completed',
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
-                                color: Color(0xff59C36A)),
+                                color: const Color(0xff59C36A)),
                                 text_widget(' 10 January 2022',
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
-                                color: Color(0xff23496B)),
+                                color: const Color(0xff23496B)),
                               ],
                             ),
                     ],
                   ),
-                  Spacer(),
+                  const Spacer(),
                   Container(
                   height: 4.h,
                   width: 9.w,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: Color(0xffFB0202),
+                    color: const Color(0xffFB0202),
                     borderRadius: BorderRadius.circular(8)
                   ),
                   child:  Image.asset('assets/icons/za10.png',
@@ -131,7 +131,7 @@ class CompleteWorkPage extends StatelessWidget {
               height: 8.h,
               width: 88.w,
               decoration: BoxDecoration(
-                color: Color(0xffF8F8F8),
+                color: const Color(0xffF8F8F8),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Row(
@@ -142,28 +142,28 @@ class CompleteWorkPage extends StatelessWidget {
                       text_widget('Irene foks',
                               fontSize: 15.sp,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xff23496B)),
+                            color: const Color(0xff23496B)),
                             Row(
                               children: [
                                 text_widget('Completed',
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
-                                color: Color(0xff59C36A)),
+                                color: const Color(0xff59C36A)),
                                 text_widget(' 10 January 2022',
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
-                                color: Color(0xff23496B)),
+                                color: const Color(0xff23496B)),
                               ],
                             ),
                     ],
                   ),
-                  Spacer(),
+                  const Spacer(),
                   Container(
                   height: 4.h,
                   width: 9.w,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: Color(0xffFB0202),
+                    color: const Color(0xffFB0202),
                     borderRadius: BorderRadius.circular(8)
                   ),
                   child:  Image.asset('assets/icons/za10.png',
@@ -184,7 +184,7 @@ class CompleteWorkPage extends StatelessWidget {
               height: 8.h,
               width: 88.w,
               decoration: BoxDecoration(
-                color: Color(0xffF8F8F8),
+                color: const Color(0xffF8F8F8),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Row(
@@ -195,28 +195,28 @@ class CompleteWorkPage extends StatelessWidget {
                       text_widget('Irene foks',
                               fontSize: 15.sp,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xff23496B)),
+                            color: const Color(0xff23496B)),
                             Row(
                               children: [
                                 text_widget('Completed',
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
-                                color: Color(0xff59C36A)),
+                                color: const Color(0xff59C36A)),
                                 text_widget(' 10 January 2022',
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
-                                color: Color(0xff23496B)),
+                                color: const Color(0xff23496B)),
                               ],
                             ),
                     ],
                   ),
-                  Spacer(),
+                  const Spacer(),
                   Container(
                   height: 4.h,
                   width: 9.w,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: Color(0xffFB0202),
+                    color: const Color(0xffFB0202),
                     borderRadius: BorderRadius.circular(8)
                   ),
                   child:  Image.asset('assets/icons/za10.png',
@@ -237,7 +237,7 @@ class CompleteWorkPage extends StatelessWidget {
               height: 8.h,
               width: 88.w,
               decoration: BoxDecoration(
-                color: Color(0xffF8F8F8),
+                color: const Color(0xffF8F8F8),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Row(
@@ -248,28 +248,28 @@ class CompleteWorkPage extends StatelessWidget {
                       text_widget('Irene foks',
                               fontSize: 15.sp,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xff23496B)),
+                            color: const Color(0xff23496B)),
                             Row(
                               children: [
                                 text_widget('Completed',
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
-                                color: Color(0xff59C36A)),
+                                color: const Color(0xff59C36A)),
                                 text_widget(' 10 January 2022',
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
-                                color: Color(0xff23496B)),
+                                color: const Color(0xff23496B)),
                               ],
                             ),
                     ],
                   ),
-                  Spacer(),
+                  const Spacer(),
                   Container(
                   height: 4.h,
                   width: 9.w,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: Color(0xffFB0202),
+                    color: const Color(0xffFB0202),
                     borderRadius: BorderRadius.circular(8)
                   ),
                   child:  Image.asset('assets/icons/za10.png',

@@ -13,7 +13,7 @@ class PrivacyPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xffFFFFFF),
+      backgroundColor: const Color(0xffFFFFFF),
                            appBar: AppBar(
           foregroundColor: Colors.white,
           surfaceTintColor: Colors.white,
@@ -30,13 +30,13 @@ class PrivacyPage extends StatelessWidget {
                   Get.back();
                 },
               ),
-              Spacer(),
+              const Spacer(),
               text_widget(
             'Privacy Policy',
                 fontSize: 19.5.sp,
                 fontWeight: FontWeight.w600,
               ),
-              Spacer(),
+              const Spacer(),
               //  PopupMenuButton<String>(
               //       color: MyColors.white,
               //       offset: Offset(2, 40),
@@ -73,7 +73,7 @@ class PrivacyPage extends StatelessWidget {
                 text_widget('Heading here',
                   fontSize: 17.sp,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xff1E1E1E)),
+                  color: const Color(0xff1E1E1E)),
                   SizedBox(
                   height: 2.h,
                 ),
@@ -81,14 +81,14 @@ class PrivacyPage extends StatelessWidget {
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
                                 textAlign: TextAlign.start,
-                                color: Color(0xff696969)),
+                                color: const Color(0xff696969)),
                                 SizedBox(
                   height: 2.h,
                 ),
                 text_widget('Heading here',
                   fontSize: 17.sp,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xff1E1E1E)),
+                  color: const Color(0xff1E1E1E)),
                   SizedBox(
                   height: 2.h,
                 ),
@@ -96,7 +96,7 @@ class PrivacyPage extends StatelessWidget {
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
                                 textAlign: TextAlign.start,
-                                color: Color(0xff696969)),
+                                color: const Color(0xff696969)),
                                 SizedBox(
                                 height: 1.h,
                               ),
@@ -104,7 +104,7 @@ class PrivacyPage extends StatelessWidget {
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
                                 textAlign: TextAlign.start,
-                                color: Color(0xff696969)),
+                                color: const Color(0xff696969)),
                                 SizedBox(
                                 height: 1.h,
                               ),
@@ -112,7 +112,7 @@ class PrivacyPage extends StatelessWidget {
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
                                 textAlign: TextAlign.start,
-                                color: Color(0xff696969)),
+                                color: const Color(0xff696969)),
                                 SizedBox(
                                 height: 1.h,
                               ),
@@ -120,7 +120,7 @@ class PrivacyPage extends StatelessWidget {
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
                                 textAlign: TextAlign.start,
-                                color: Color(0xff696969)),
+                                color: const Color(0xff696969)),
                                 SizedBox(
                                 height: 1.h,
                               ),
@@ -128,7 +128,7 @@ class PrivacyPage extends StatelessWidget {
                                   fontSize: 13.sp,
                                 fontWeight: FontWeight.w400,
                                 textAlign: TextAlign.start,
-                                color: Color(0xff696969)),
+                                color: const Color(0xff696969)),
           ],
         ),
       ),

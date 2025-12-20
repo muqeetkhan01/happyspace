@@ -38,14 +38,14 @@ class _InboxPageMobileState extends State<InboxPageMobile> {
              DiamondMenuIcon(icon: Remix.arrow_left_s_line,clr: MyColors.primary,
                             clr1: MyColors.white,
                             ),
-          Spacer(),
+          const Spacer(),
             text_widget(
               "Inbox",
               fontSize: 19.5.sp,
               fontWeight: FontWeight.w600,
             ),
-          Spacer(),
-          CircleAvatar(
+          const Spacer(),
+          const CircleAvatar(
             backgroundColor: Colors.transparent,
           )
 
@@ -100,7 +100,7 @@ class _InboxPageMobileState extends State<InboxPageMobile> {
                             ...List.generate(4, (index) {
                               return onPress(
                                 ontap: () {
-                                  Get.to(ChatScreenView(isBot: false));
+                                  Get.to(const ChatScreenView(isBot: false));
                                 },
                                 child: Padding(
                                   padding: const EdgeInsets.only(bottom: 14.0),
@@ -157,7 +157,7 @@ class _InboxPageMobileState extends State<InboxPageMobile> {
                                               text_widget(
                                                 "10:41AM".tr,
                                                 fontSize: 13.sp,
-                                                color: Color(0xff787878),
+                                                color: const Color(0xff787878),
                                                 fontWeight: FontWeight.w400,
                                               ),
                                               SizedBox(height: 2.3.h),
@@ -227,14 +227,14 @@ class _InboxPageMobile1State extends State<InboxPageMobile1> {
              DiamondMenuIcon(icon: Remix.arrow_left_s_line,clr: MyColors.primary,
                             clr1: MyColors.white,
                             ),
-          Spacer(),
+          const Spacer(),
             text_widget(
               "Inbox",
               fontSize: 19.5.sp,
               fontWeight: FontWeight.w600,
             ),
-          Spacer(),
-          CircleAvatar(
+          const Spacer(),
+          const CircleAvatar(
             backgroundColor: Colors.transparent,
           )
 
@@ -289,7 +289,7 @@ class _InboxPageMobile1State extends State<InboxPageMobile1> {
                             ...List.generate(4, (index) {
                               return onPress(
                                 ontap: () {
-                                  Get.to(ChatScreenView1(isBot: true));
+                                  Get.to(const ChatScreenView1(isBot: true));
                                 },
                                 child: Padding(
                                   padding: const EdgeInsets.only(bottom: 14.0),
@@ -346,7 +346,7 @@ class _InboxPageMobile1State extends State<InboxPageMobile1> {
                                               text_widget(
                                                 "10:41AM".tr,
                                                 fontSize: 13.sp,
-                                                color: Color(0xff787878),
+                                                color: const Color(0xff787878),
                                                 fontWeight: FontWeight.w400,
                                               ),
                                               SizedBox(height: 2.3.h),

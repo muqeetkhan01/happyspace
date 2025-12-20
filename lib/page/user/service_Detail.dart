@@ -21,7 +21,7 @@ class ServiceDetail extends StatefulWidget {
 }
 
 class _ServiceDetailState extends State<ServiceDetail> {
-   PageController _controller = PageController();
+   final PageController _controller = PageController();
   int _currentIndex = 0;
   final int totalPages = 3;
 
@@ -45,7 +45,7 @@ class _ServiceDetailState extends State<ServiceDetail> {
       floatingActionButton:   gradientButton("Set schedule",
                                             font: 16, txtColor: MyColors.white,
                                             ontap: () {
-                                              Get.to(BookService());
+                                              Get.to(const BookService());
                                         
                                         },
                                             width: 90,
@@ -55,7 +55,7 @@ class _ServiceDetailState extends State<ServiceDetail> {
                                             clr: MyColors.primary),
       body: Stack(
         children: [
-          Container(
+          SizedBox(
             height: 40.h,
             child: Stack(
               children: [
@@ -89,14 +89,14 @@ class _ServiceDetailState extends State<ServiceDetail> {
           children: List.generate(totalPages, (index) {
             bool isActive = index == _currentIndex;
             return AnimatedContainer(
-              duration: Duration(milliseconds: 300),
-              margin: EdgeInsets.symmetric(horizontal: 8),
+              duration: const Duration(milliseconds: 300),
+              margin: const EdgeInsets.symmetric(horizontal: 8),
               width: isActive ? 18 : 14,
               height: isActive ? 18 : 14,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 gradient: isActive
-                    ? LinearGradient(
+                    ? const LinearGradient(
                         colors: [Colors.blue, Colors.purpleAccent],
                         begin: Alignment.topLeft,
                         end: Alignment.bottomRight,
@@ -128,7 +128,7 @@ class _ServiceDetailState extends State<ServiceDetail> {
             child: Container(
               height: 64.h,
               width: Get.width,
-             decoration: BoxDecoration(
+             decoration: const BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.only(
                 topLeft: Radius.circular(30),
@@ -147,7 +147,7 @@ class _ServiceDetailState extends State<ServiceDetail> {
                         onPress(
                         
                              ontap: (){
-                                      Get.to(ProfileView());
+                                      Get.to(const ProfileView());
                                     },
                           
                           child: Image.asset("assets/icons/dp.png",height: 5.6.h)),
@@ -160,17 +160,17 @@ class _ServiceDetailState extends State<ServiceDetail> {
                                 children: [
                                   onPress(
                                     ontap: (){
-                                      Get.to(ProfileView());
+                                      Get.to(const ProfileView());
                                     },
                                     child: text_widget("Irene foks",
                                     fontSize: 18.sp,
                                     fontWeight: FontWeight.w600,
                                     ),
                                   ),
-                                  Spacer(),
+                                  const Spacer(),
                                   onPress(
                                     ontap: (){
-                                      Get.to(ChatScreenView(isBot: false));
+                                      Get.to(const ChatScreenView(isBot: false));
                                     },
                                     child: Image.asset("assets/images/chat.png",height: 5.h))
                                 ],
@@ -179,22 +179,22 @@ class _ServiceDetailState extends State<ServiceDetail> {
                               Row(
                                 children: [
                                    Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 2.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 2.h,
                                                                   ),
                                                                     SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 2.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 2.h,
                                                                   ),
                                                                   SizedBox(width: 1.w),
@@ -211,7 +211,7 @@ class _ServiceDetailState extends State<ServiceDetail> {
                     ),
                     Row(
                       children: [
-                        Spacer(),
+                        const Spacer(),
                         text_widget("\$18",
                         fontSize: 19.sp,
                         fontWeight: FontWeight.bold,
@@ -251,7 +251,7 @@ class _ServiceDetailState extends State<ServiceDetail> {
                     text_widget("Reviews",
                     fontWeight: FontWeight.w600,
                     ),
-                    Spacer(),
+                    const Spacer(),
                     text_widget("See More ",
                     fontSize: 13.3.sp,
                     fontWeight: FontWeight.w400,
@@ -273,14 +273,14 @@ class _ServiceDetailState extends State<ServiceDetail> {
                            ),
                            SizedBox(width: 2.w),
                            Icon(Remix.star_fill,
-                           color: Color(0xffFFD040),
+                           color: const Color(0xffFFD040),
                            size: 3.5.h,
                            )
                          ],
                        ),
                        SizedBox(height: 1.4.h),
                        text_widget("923 Ratings\nand 257 Reviews",
-                       color: Color(0xff090F47).withOpacity(0.45),
+                       color: const Color(0xff090F47).withOpacity(0.45),
                        fontSize: 14.4.sp,
                        ),
                
@@ -289,15 +289,15 @@ class _ServiceDetailState extends State<ServiceDetail> {
                    SizedBox(width: 4.w),
                    SizedBox(
                      height: 18.h,
-                     child: VerticalDivider(
+                     child: const VerticalDivider(
                        
                      ),
                    ),
                    SizedBox(width: 4.w),
-                   Expanded(
+                   const Expanded(
                      child: Column(
                        crossAxisAlignment: CrossAxisAlignment.start,
-                       children: const [
+                       children: [
                      RatingProgressWidget(rating: 4, percentage: 67, fillColor: Colors.red),
                      SizedBox(height: 8),
                      RatingProgressWidget(rating: 4, percentage: 20, fillColor: Colors.red),
@@ -316,7 +316,7 @@ class _ServiceDetailState extends State<ServiceDetail> {
                Container(
                 width: Get.width,
                  decoration: BoxDecoration(
-                   color: Color(0xffF8F8F8),
+                   color: const Color(0xffF8F8F8),
                    borderRadius: BorderRadius.circular(14)
                  ),
                  child: Padding(
@@ -338,22 +338,22 @@ class _ServiceDetailState extends State<ServiceDetail> {
                        Row(
                         children: [
                           Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                     SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                         ],

@@ -13,7 +13,7 @@ class NotificationPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return  Scaffold(
-      backgroundColor: Color(0xffFFFFFF),
+      backgroundColor: const Color(0xffFFFFFF),
          appBar: AppBar(
           foregroundColor: Colors.white,
           surfaceTintColor: Colors.white,
@@ -30,13 +30,13 @@ class NotificationPage extends StatelessWidget {
                   Get.back();
                 },
               ),
-              Spacer(),
+              const Spacer(),
               text_widget(
                 "Notifications",
                 fontSize: 19.5.sp,
                 fontWeight: FontWeight.w600,
               ),
-              Spacer(),
+              const Spacer(),
               //  PopupMenuButton<String>(
               //       color: MyColors.white,
               //       offset: Offset(2, 40),
@@ -79,7 +79,7 @@ class NotificationPage extends StatelessWidget {
               height: 9.h,
               width: 88.w,
               decoration: BoxDecoration(
-                color: Color(0xffF8F8F8),
+                color: const Color(0xffF8F8F8),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Row(
@@ -87,7 +87,7 @@ class NotificationPage extends StatelessWidget {
                 children: [
                 CircleAvatar(
                   radius: 4.h,
-                  backgroundColor: Color(0xffFFFFFF),
+                  backgroundColor: const Color(0xffFFFFFF),
                   child: Image.asset('assets/icons/za6.png',
                       height: 2.h,
                       ) ,
@@ -101,14 +101,14 @@ class NotificationPage extends StatelessWidget {
                       text_widget('Password Update Succcessful',
                               fontSize: 15.sp,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xff000000)),
-                            SizedBox(
+                            color: const Color(0xff000000)),
+                            const SizedBox(
                               height: 2,
                             ),
                             text_widget('Notify customers when a product is dropping',
                               fontSize: 12.sp,
                             fontWeight: FontWeight.w400,
-                            color: Color(0xff8F8F8F)),
+                            color: const Color(0xff8F8F8F)),
                     ],
                   ),
                 ],
@@ -125,7 +125,7 @@ class NotificationPage extends StatelessWidget {
               height: 9.h,
               width: 88.w,
               decoration: BoxDecoration(
-                color: Color(0xffF8F8F8),
+                color: const Color(0xffF8F8F8),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Row(
@@ -133,7 +133,7 @@ class NotificationPage extends StatelessWidget {
                 children: [
                 CircleAvatar(
                   radius: 4.h,
-                  backgroundColor: Color(0xffFFFFFF),
+                  backgroundColor: const Color(0xffFFFFFF),
                   child: Image.asset('assets/icons/za7.png',
                       height: 2.h,
                       ) ,
@@ -147,14 +147,14 @@ class NotificationPage extends StatelessWidget {
                       text_widget('Account Setup Successful',
                               fontSize: 15.sp,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xff000000)),
-                            SizedBox(
+                            color: const Color(0xff000000)),
+                            const SizedBox(
                               height: 2,
                             ),
                             text_widget('Notify customers when a product is dropping',
                               fontSize: 12.sp,
                             fontWeight: FontWeight.w400,
-                            color: Color(0xff8F8F8F)),
+                            color: const Color(0xff8F8F8F)),
                     ],
                   ),
                 ],
@@ -171,7 +171,7 @@ class NotificationPage extends StatelessWidget {
               height: 9.h,
               width: 88.w,
               decoration: BoxDecoration(
-                color: Color(0xffF8F8F8),
+                color: const Color(0xffF8F8F8),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Row(
@@ -179,7 +179,7 @@ class NotificationPage extends StatelessWidget {
                 children: [
                 CircleAvatar(
                   radius: 4.h,
-                  backgroundColor: Color(0xffFFFFFF),
+                  backgroundColor: const Color(0xffFFFFFF),
                   child: Image.asset('assets/icons/za8.png',
                       height: 1.7.h,
                       ) ,
@@ -193,14 +193,14 @@ class NotificationPage extends StatelessWidget {
                       text_widget('Debit Card added Successfully',
                               fontSize: 15.sp,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xff000000)),
-                            SizedBox(
+                            color: const Color(0xff000000)),
+                            const SizedBox(
                               height: 2,
                             ),
                             text_widget('Notify customers when a product is dropping',
                               fontSize: 12.sp,
                             fontWeight: FontWeight.w400,
-                            color: Color(0xff8F8F8F)),
+                            color: const Color(0xff8F8F8F)),
                     ],
                   ),
                 ],
@@ -217,7 +217,7 @@ class NotificationPage extends StatelessWidget {
               height: 9.h,
               width: 88.w,
               decoration: BoxDecoration(
-                color: Color(0xffF8F8F8),
+                color: const Color(0xffF8F8F8),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Row(
@@ -225,7 +225,7 @@ class NotificationPage extends StatelessWidget {
                 children: [
                 CircleAvatar(
                   radius: 4.h,
-                  backgroundColor: Color(0xffFFFFFF),
+                  backgroundColor: const Color(0xffFFFFFF),
                   child: Image.asset('assets/icons/za6.png',
                       height: 2.h,
                       ) ,
@@ -239,14 +239,14 @@ class NotificationPage extends StatelessWidget {
                       text_widget('Password Update Succcessful',
                               fontSize: 15.sp,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xff000000)),
-                            SizedBox(
+                            color: const Color(0xff000000)),
+                            const SizedBox(
                               height: 2,
                             ),
                             text_widget('Notify customers when a product is dropping',
                               fontSize: 12.sp,
                             fontWeight: FontWeight.w400,
-                            color: Color(0xff8F8F8F)),
+                            color: const Color(0xff8F8F8F)),
                     ],
                   ),
                 ],

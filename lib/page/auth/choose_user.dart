@@ -59,8 +59,8 @@ class _ChooseUserState extends State<ChooseUser> {
                       setState(() {
                         userType = 1;
                       });
-                      Timer(Duration(seconds: 1), () {
-                                        Get.offAll(LoginPage());
+                      Timer(const Duration(seconds: 1), () {
+                                        Get.offAll(const LoginPage());
 
                       });
                     },
@@ -72,7 +72,7 @@ class _ChooseUserState extends State<ChooseUser> {
                       decoration: BoxDecoration(
                           color: userType == 1
                               ? MyColors.primary
-                              : Color(0xffF8F8F8),
+                              : const Color(0xffF8F8F8),
                           borderRadius: BorderRadius.circular(15)),
                       child: Row(children: [
                         Column(
@@ -92,7 +92,7 @@ class _ChooseUserState extends State<ChooseUser> {
                               fontWeight: FontWeight.bold,
                            color: userType == 1 ? MyColors.white : Colors.black,
                             ),
-                            SizedBox(
+                            const SizedBox(
                               height: 3,
                             ),
                             text_widget(
@@ -102,7 +102,7 @@ class _ChooseUserState extends State<ChooseUser> {
                                 color: userType == 1 ? MyColors.white.withOpacity(0.9) : Colors.black,)
                           ],
                         ),
-                        Spacer(),
+                        const Spacer(),
                         Image.asset(
                             userType == 1
                                 ? 'assets/icons/df6.png'
@@ -120,8 +120,8 @@ class _ChooseUserState extends State<ChooseUser> {
                       setState(() {
                         userType = 2;
                       });
-                      Timer(Duration(seconds: 1), () {
-                        Get.offAll(LoginPage());
+                      Timer(const Duration(seconds: 1), () {
+                        Get.offAll(const LoginPage());
                       });
                     },
                     child:  Container(
@@ -132,7 +132,7 @@ class _ChooseUserState extends State<ChooseUser> {
                       decoration: BoxDecoration(
                           color: userType == 2
                               ? MyColors.primary
-                              : Color(0xffF8F8F8),
+                              : const Color(0xffF8F8F8),
                           borderRadius: BorderRadius.circular(15)),
                       child: Row(children: [
                         Column(
@@ -152,7 +152,7 @@ class _ChooseUserState extends State<ChooseUser> {
                               fontWeight: FontWeight.bold,
                            color: userType == 2 ? MyColors.white : Colors.black,
                             ),
-                            SizedBox(
+                            const SizedBox(
                               height: 3,
                             ),
                             text_widget(
@@ -162,7 +162,7 @@ class _ChooseUserState extends State<ChooseUser> {
                                 color: userType == 2 ? MyColors.white.withOpacity(0.9) : Colors.black,)
                           ],
                         ),
-                        Spacer(),
+                        const Spacer(),
                         Image.asset(
                             userType == 1
                                 ? 'assets/icons/df6.png'

@@ -21,7 +21,7 @@ class BookService extends StatefulWidget {
 }
 
 class _BookServiceState extends State<BookService> {
-   PageController _controller = PageController();
+   final PageController _controller = PageController();
   int _currentIndex = 0;
   final int totalPages = 3;
 
@@ -55,7 +55,7 @@ class _BookServiceState extends State<BookService> {
       body: Stack(
         // alignment: Alignment.bottomCenter,
         children: [
-          Container(
+          SizedBox(
             height: 40.h,
             child: Stack(
               children: [
@@ -89,14 +89,14 @@ class _BookServiceState extends State<BookService> {
           children: List.generate(totalPages, (index) {
             bool isActive = index == _currentIndex;
             return AnimatedContainer(
-              duration: Duration(milliseconds: 300),
-              margin: EdgeInsets.symmetric(horizontal: 8),
+              duration: const Duration(milliseconds: 300),
+              margin: const EdgeInsets.symmetric(horizontal: 8),
               width: isActive ? 18 : 14,
               height: isActive ? 18 : 14,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 gradient: isActive
-                    ? LinearGradient(
+                    ? const LinearGradient(
                         colors: [Colors.blue, Colors.purpleAccent],
                         begin: Alignment.topLeft,
                         end: Alignment.bottomRight,
@@ -128,7 +128,7 @@ class _BookServiceState extends State<BookService> {
             child: Container(
               height: 64.h,
               width: Get.width,
-             decoration: BoxDecoration(
+             decoration: const BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.only(
                 topLeft: Radius.circular(30),
@@ -146,7 +146,7 @@ class _BookServiceState extends State<BookService> {
                       children: [
                         onPress(
                            ontap: (){
-                                      Get.to(ProfileView());
+                                      Get.to(const ProfileView());
                                     },
                           child: Image.asset("assets/icons/dp.png",height: 5.6.h)),
                         SizedBox(width: 3.w),
@@ -158,7 +158,7 @@ class _BookServiceState extends State<BookService> {
                                 children: [
                                   onPress(
  ontap: (){
-                                      Get.to(ProfileView());
+                                      Get.to(const ProfileView());
                                     },
 
                                     child: text_widget("Irene foks",
@@ -166,10 +166,10 @@ class _BookServiceState extends State<BookService> {
                                     fontWeight: FontWeight.w600
                                     ),
                                   ),
-                                  Spacer(),
+                                  const Spacer(),
                                   onPress(
                                     ontap: (){
-                                      Get.to(ChatScreenView(isBot: false));
+                                      Get.to(const ChatScreenView(isBot: false));
                                     },
                                     child: Image.asset("assets/images/chat.png",height: 5.h))
                                 ],
@@ -178,22 +178,22 @@ class _BookServiceState extends State<BookService> {
                               Row(
                                 children: [
                                    Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 2.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 2.h,
                                                                   ),
                                                                     SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 2.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 2.h,
                                                                   ),
                                                                   SizedBox(width: 1.w),
@@ -210,7 +210,7 @@ class _BookServiceState extends State<BookService> {
                     ),
                     Row(
                       children: [
-                        Spacer(),
+                        const Spacer(),
                         text_widget("\$18",
                         fontSize: 19.sp,
                         fontWeight: FontWeight.bold,

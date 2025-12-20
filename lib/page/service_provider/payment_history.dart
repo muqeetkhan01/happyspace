@@ -13,7 +13,7 @@ class PaymentHistoryPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return  Scaffold(
-      backgroundColor: Color(0xffFFFFFF),
+      backgroundColor: const Color(0xffFFFFFF),
             appBar: AppBar(
           foregroundColor: Colors.white,
           surfaceTintColor: Colors.white,
@@ -30,13 +30,13 @@ class PaymentHistoryPage extends StatelessWidget {
                   Get.back();
                 },
               ),
-              Spacer(),
+              const Spacer(),
               text_widget(
                 "Payment History",
                 fontSize: 19.5.sp,
                 fontWeight: FontWeight.w600,
               ),
-              Spacer(),
+              const Spacer(),
               //  PopupMenuButton<String>(
               //       color: MyColors.white,
               //       offset: Offset(2, 40),
@@ -81,13 +81,13 @@ class PaymentHistoryPage extends StatelessWidget {
                   width: 35.w,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: Color(0xffFFD040),
+                    color: const Color(0xffFFD040),
                     borderRadius: BorderRadius.circular(15)
                   ),
                   child:text_widget('5 Mar 2022  -  5 Mar 2023',
                                   fontSize: 12.sp,
                                 fontWeight: FontWeight.bold,
-                                color: Color(0xffFFFFFF)), 
+                                color: const Color(0xffFFFFFF)), 
                 ),
               ),
               SizedBox(
@@ -101,7 +101,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -109,7 +109,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -123,14 +123,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -139,7 +139,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -154,7 +154,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -162,7 +162,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -176,14 +176,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -192,7 +192,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -207,7 +207,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -215,7 +215,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -229,14 +229,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -245,7 +245,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -260,7 +260,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -268,7 +268,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -282,14 +282,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -298,7 +298,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -313,7 +313,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -321,7 +321,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -335,14 +335,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -351,7 +351,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -366,7 +366,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -374,7 +374,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -388,14 +388,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -404,7 +404,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -419,7 +419,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -427,7 +427,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -441,14 +441,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -457,7 +457,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -472,7 +472,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -480,7 +480,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -494,14 +494,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -510,7 +510,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -525,7 +525,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -533,7 +533,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -547,14 +547,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -563,7 +563,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),
@@ -578,7 +578,7 @@ class PaymentHistoryPage extends StatelessWidget {
                 height: 8.h,
                 width: 88.w,
                 decoration: BoxDecoration(
-                  color: Color(0xffF8F8F8),
+                  color: const Color(0xffF8F8F8),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -586,7 +586,7 @@ class PaymentHistoryPage extends StatelessWidget {
                   children: [
                   CircleAvatar(
                     radius: 4.h,
-                    backgroundColor: Color(0xffF5F5F5),
+                    backgroundColor: const Color(0xffF5F5F5),
                     child: Image.asset('assets/icons/za11.png',
                         height: 2.3.h,
                         ) ,
@@ -600,14 +600,14 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('Apple',
                                 fontSize: 15.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xff000000)),
-                              SizedBox(
+                              color: const Color(0xff000000)),
+                              const SizedBox(
                                 height: 4,
                               ),
                               text_widget('Dec 12 2021 at 10:00 pm',
                                 fontSize: 12.sp,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xff525252)),
+                              color: const Color(0xff525252)),
                       ],
                     ),
                     SizedBox(
@@ -616,7 +616,7 @@ class PaymentHistoryPage extends StatelessWidget {
                         text_widget('\$45',
                                 fontSize: 16.sp,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xffFB0202)),
+                              color: const Color(0xffFB0202)),
                   ],
                 ),
               ),

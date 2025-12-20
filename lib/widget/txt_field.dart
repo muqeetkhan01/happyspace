@@ -64,7 +64,7 @@ Widget textFieldWithPrefixSuffuxIconAndHintText(String hintText,
                 fontWeight: FontWeight.w400,
                 color: hintColor ?? Colors.black54),
             contentPadding:  EdgeInsets.symmetric(vertical:padd?? 16),
-            suffixIconConstraints: BoxConstraints(),
+            suffixIconConstraints: const BoxConstraints(),
              suffixIcon:
            isSuffix && suffixIcon.toString().contains("assets")?Padding(
                padding: const EdgeInsets.only(right:14.0),
@@ -112,15 +112,15 @@ Widget textFieldWithPrefixSuffuxIconAndHintText(String hintText,
                   )
                 : const SizedBox(),
             filled: true,
-            fillColor: fillColor ?? Color(0xffF7F7F7),
+            fillColor: fillColor ?? const Color(0xffF7F7F7),
             enabledBorder: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(radius ?? 35),
                 borderSide:
-                    BorderSide(color: bColor ?? Color(0xffD3DEF3), width: 1)),
+                    BorderSide(color: bColor ?? const Color(0xffD3DEF3), width: 1)),
             disabledBorder: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(radius ?? 35),
                 borderSide:
-                    BorderSide(color: bColor ?? Color(0xffE6DCCD), width: 1)),
+                    BorderSide(color: bColor ?? const Color(0xffE6DCCD), width: 1)),
             focusedBorder: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(radius ?? 35),
                 borderSide: BorderSide(color: MyColors.primary, width: 1))),

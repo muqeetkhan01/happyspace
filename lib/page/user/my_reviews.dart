@@ -20,7 +20,7 @@ class _MyReviewPageState extends State<MyReviewPage> {
   @override
   Widget build(BuildContext context) {
     return  Scaffold(
-      backgroundColor: Color(0xffFFFFFF),
+      backgroundColor: const Color(0xffFFFFFF),
                   appBar: AppBar(
           foregroundColor: Colors.white,
           surfaceTintColor: Colors.white,
@@ -37,13 +37,13 @@ class _MyReviewPageState extends State<MyReviewPage> {
                   Get.back();
                 },
               ),
-              Spacer(),
+              const Spacer(),
               text_widget(
                 "My Reviews",
                 fontSize: 19.5.sp,
                 fontWeight: FontWeight.w600,
               ),
-              Spacer(),
+              const Spacer(),
               //  PopupMenuButton<String>(
               //       color: MyColors.white,
               //       offset: Offset(2, 40),
@@ -83,7 +83,7 @@ class _MyReviewPageState extends State<MyReviewPage> {
               Container(
                 width: Get.width,
                  decoration: BoxDecoration(
-                   color: Color(0xffF8F8F8),
+                   color: const Color(0xffF8F8F8),
                    borderRadius: BorderRadius.circular(14)
                  ),
                  child: Padding(
@@ -105,22 +105,22 @@ class _MyReviewPageState extends State<MyReviewPage> {
                        Row(
                         children: [
                           Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                     SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                         ],
@@ -141,7 +141,7 @@ class _MyReviewPageState extends State<MyReviewPage> {
               Container(
                 width: Get.width,
                  decoration: BoxDecoration(
-                   color: Color(0xffF8F8F8),
+                   color: const Color(0xffF8F8F8),
                    borderRadius: BorderRadius.circular(14)
                  ),
                  child: Padding(
@@ -163,22 +163,22 @@ class _MyReviewPageState extends State<MyReviewPage> {
                        Row(
                         children: [
                           Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                     SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                         ],

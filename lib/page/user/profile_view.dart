@@ -34,7 +34,7 @@ class _ProfileViewState extends State<ProfileView> {
                             DiamondMenuIcon(icon: Remix.arrow_left_s_line,clr: MyColors.primary,
                             clr1: MyColors.white,
                             ),
-                            Spacer(),
+                            const Spacer(),
                           
                             // SizedBox(width: 2.w,),
                             // Image.asset("assets/icons/setting.png",height: 2.5.h,),
@@ -70,7 +70,7 @@ class _ProfileViewState extends State<ProfileView> {
                 children: [
                   Expanded(child: Container(
                     decoration: BoxDecoration(
-                      color: Color(0xffFAFAFA),
+                      color: const Color(0xffFAFAFA),
                       borderRadius: BorderRadius.circular(14)
                     ),
                     child: Padding(
@@ -85,12 +85,12 @@ class _ProfileViewState extends State<ProfileView> {
                           SizedBox(height: 1.h),
                           text_widget("Reviews",
                           fontSize: 14.6.sp,
-                          color: Color(0xff23496B).withOpacity(0.50),
+                          color: const Color(0xff23496B).withOpacity(0.50),
                           ),
                           SizedBox(height: 1.h),
                           text_widget("4.5",
                           fontSize: 14.6.sp,
-                          color: Color(0xff23496B),
+                          color: const Color(0xff23496B),
                           ),
                           SizedBox(height: 1.3.h),
                       
@@ -136,7 +136,7 @@ class _ProfileViewState extends State<ProfileView> {
 
                      Expanded(child: Container(
                     decoration: BoxDecoration(
-                      color: Color(0xffFAFAFA),
+                      color: const Color(0xffFAFAFA),
                       borderRadius: BorderRadius.circular(14)
                     ),
                     child: Padding(
@@ -151,12 +151,12 @@ class _ProfileViewState extends State<ProfileView> {
                           SizedBox(height: 1.h),
                           text_widget("Experience",
                           fontSize: 14.6.sp,
-                          color: Color(0xff23496B).withOpacity(0.50),
+                          color: const Color(0xff23496B).withOpacity(0.50),
                           ),
                           SizedBox(height: 1.h),
                           text_widget("4. Years",
                           fontSize: 14.6.sp,
-                          color: Color(0xff23496B),
+                          color: const Color(0xff23496B),
                           ),
                           SizedBox(height: 1.3.h),
                       
@@ -184,7 +184,7 @@ class _ProfileViewState extends State<ProfileView> {
               ...List.generate(3, (index){
                 return                                  onPress(
                                           ontap: (){
-                                            Get.to(ServiceDetail());
+                                            Get.to(const ServiceDetail());
                                           },
                                            child: Padding(
                                             padding: const EdgeInsets.all(
@@ -195,7 +195,7 @@ class _ProfileViewState extends State<ProfileView> {
                                             Container(
                                               width: 40.w,
                                               decoration: BoxDecoration(
-                                                color: Color(0xffF8F8F8),
+                                                color: const Color(0xffF8F8F8),
                                                 borderRadius:
                                                     BorderRadius.circular(18),
                                               ),
@@ -205,7 +205,7 @@ class _ProfileViewState extends State<ProfileView> {
                                                   // Spacer(),
                                                   ClipRRect(
                                                     
-                                                      borderRadius:  BorderRadius.only(
+                                                      borderRadius:  const BorderRadius.only(
                                                         topLeft: Radius.circular(18),
                                                         topRight: Radius.circular(18),
                                                       ),
@@ -247,14 +247,14 @@ class _ProfileViewState extends State<ProfileView> {
                                                         Row(
                                                           children: [
                                                             Icon(Remix.star_fill,
-                                                            color: Color(0xffFFD040),
+                                                            color: const Color(0xffFFD040),
                                                             size: 1.3.h,
                                                             ),
                                                             SizedBox(width: 1.w),
                                                             text_widget("5.0",
                                                             fontSize: 12.5.sp,
                                                             ),
-                                                            Spacer(),
+                                                            const Spacer(),
                                                             text_widget("\$18/hr",
                                                             color: MyColors.primary,
                                                             fontSize: 17.sp,
@@ -288,10 +288,10 @@ class _ProfileViewState extends State<ProfileView> {
                     text_widget("Reviews",
                     fontWeight: FontWeight.w600,
                     ),
-                    Spacer(),
+                    const Spacer(),
                     onPress(
                       ontap: (){
-                        Get.to(MyReviewPage());
+                        Get.to(const MyReviewPage());
                       },
                       child: text_widget("See More ",
                       fontSize: 13.3.sp,
@@ -304,7 +304,7 @@ class _ProfileViewState extends State<ProfileView> {
                Container(
                 width: Get.width,
                  decoration: BoxDecoration(
-                   color: Color(0xffF8F8F8),
+                   color: const Color(0xffF8F8F8),
                    borderRadius: BorderRadius.circular(14)
                  ),
                  child: Padding(
@@ -326,22 +326,22 @@ class _ProfileViewState extends State<ProfileView> {
                        Row(
                         children: [
                           Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                     SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                                                                   SizedBox(width: 0.3.w),
                                                                     Icon(Remix.star_fill,
-                                                                  color: Color(0xffFFD040),
+                                                                  color: const Color(0xffFFD040),
                                                                   size: 1.8.h,
                                                                   ),
                         ],

@@ -1,6 +1,8 @@
+import 'package:fancy_shimmer_image/fancy_shimmer_image.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:happyspace/config/colors.dart';
+import 'package:happyspace/controller/auth_controller.dart';
 import 'package:happyspace/page/service_provider/notification_page.dart';
 import 'package:happyspace/page/user/drawer_screen.dart';
 import 'package:happyspace/page/user/service_view.dart';
@@ -42,31 +44,40 @@ class _UserHomeState extends State<UserHome> {
                               icon: Icons.menu,
                               clr: Colors.white,
                               clr1: MyColors.primary,
-                              onPressed: (){
-                        Get.find<UserDrawerController>().toggleDrawer();
-
+                              onPressed: () {
+                                Get.find<UserDrawerController>().toggleDrawer();
                               },
                             ),
-                            Spacer(),
+                            const Spacer(),
+
                             onPress(
-                              ontap: (){
-                                Get.to(NotificationPage());
-                              },
-                              child: Image.asset("assets/icons/bell.png", height: 2.5.h)),
+                                ontap: () {
+                                  Get.to(const NotificationPage());
+                                },
+                                child: Image.asset("assets/icons/bell.png",
+                                    height: 2.5.h)),
                             SizedBox(width: 2.w),
-                            Image.asset("assets/icons/dp.png", height: 5.h),
+                            currentUser1 != null && currentUser1!.imageUrl != ""
+                                ? ClipRRect(
+                                    borderRadius: BorderRadius.circular(100),
+                                    child: FancyShimmerImage(
+                                        imageUrl: currentUser1!.imageUrl ?? "",
+                                        width: 5.h,
+                                        height: 5.h),
+                                  )
+                                : Image.asset("assets/icons/dp.png",
+                                    height: 5.h),
                             // SizedBox(width: 2.w,),
                             // Image.asset("assets/icons/setting.png",height: 2.5.h,),
                           ],
                         ),
                         SizedBox(height: 1.h),
                         text_widget(
-                          "Hello Franky,",
+                          "Hello  ${currentUser1!.name},",
                           color: Colors.white,
                           fontSize: 15.6.sp,
                         ),
                         SizedBox(height: 1.h),
-
                         text_widget(
                           "What service do you need ?",
                           color: Colors.white,
@@ -79,7 +90,7 @@ class _UserHomeState extends State<UserHome> {
                   SizedBox(height: 2.h),
                   Expanded(
                     child: Container(
-                      decoration: BoxDecoration(
+                      decoration: const BoxDecoration(
                         color: Colors.white,
                         borderRadius: BorderRadius.only(
                           topLeft: Radius.circular(20),
@@ -157,7 +168,6 @@ class _UserHomeState extends State<UserHome> {
                                   ),
                                 ],
                               ),
-
                               SizedBox(height: 2.h),
                               textFieldWithPrefixSuffuxIconAndHintText(
                                 'Search...',
@@ -175,10 +185,8 @@ class _UserHomeState extends State<UserHome> {
                                 pColor: MyColors.primary1,
                               ),
                               SizedBox(height: 2.h),
-
-                              Container(
+                              SizedBox(
                                 height: 57.h,
-
                                 child: GridView.count(
                                   crossAxisCount: 2, // 3 columns
                                   crossAxisSpacing: 8,
@@ -227,7 +235,8 @@ class _UserHomeState extends State<UserHome> {
                                               ),
                                               child: Container(
                                                 decoration: BoxDecoration(
-                                                  color: Color(0xffF8F8F8),
+                                                  color:
+                                                      const Color(0xffF8F8F8),
                                                   borderRadius:
                                                       BorderRadius.circular(18),
                                                 ),
@@ -237,7 +246,6 @@ class _UserHomeState extends State<UserHome> {
                                                       imgs[index],
                                                       height: 12.h,
                                                     ),
-
                                                     Expanded(
                                                       child: Column(
                                                         mainAxisSize:
@@ -246,14 +254,14 @@ class _UserHomeState extends State<UserHome> {
                                                             CrossAxisAlignment
                                                                 .start,
                                                         children: [
-                                                          Spacer(),
+                                                          const Spacer(),
                                                           text_widget(
                                                             txt[index],
                                                             fontSize: 14.6.sp,
                                                             fontWeight:
                                                                 FontWeight.w600,
                                                           ),
-                                                          Spacer(),
+                                                          const Spacer(),
                                                         ],
                                                       ),
                                                     ),
@@ -274,7 +282,8 @@ class _UserHomeState extends State<UserHome> {
                                               ),
                                               child: Container(
                                                 decoration: BoxDecoration(
-                                                  color: Color(0xffF8F8F8),
+                                                  color:
+                                                      const Color(0xffF8F8F8),
                                                   borderRadius:
                                                       BorderRadius.circular(18),
                                                 ),
@@ -284,7 +293,6 @@ class _UserHomeState extends State<UserHome> {
                                                       imgs1[index],
                                                       height: 12.h,
                                                     ),
-
                                                     Expanded(
                                                       child: Column(
                                                         mainAxisSize:
@@ -293,14 +301,14 @@ class _UserHomeState extends State<UserHome> {
                                                             CrossAxisAlignment
                                                                 .start,
                                                         children: [
-                                                          Spacer(),
+                                                          const Spacer(),
                                                           text_widget(
                                                             txt1[index],
                                                             fontSize: 14.6.sp,
                                                             fontWeight:
                                                                 FontWeight.w600,
                                                           ),
-                                                          Spacer(),
+                                                          const Spacer(),
                                                         ],
                                                       ),
                                                     ),

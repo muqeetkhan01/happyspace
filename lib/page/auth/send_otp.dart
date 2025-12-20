@@ -1,13 +1,10 @@
 
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:get/get_connect/http/src/utils/utils.dart';
 import 'package:happyspace/config/colors.dart';
 import 'package:happyspace/page/auth/change_password.dart';
-import 'package:happyspace/page/auth/singup_page.dart';
 import 'package:happyspace/widget/custom_button.dart';
 import 'package:happyspace/widget/diamond.dart';
-import 'package:happyspace/widget/ontap.dart';
 import 'package:happyspace/widget/txt_field.dart';
 import 'package:happyspace/widget/txt_widget.dart';
 import 'package:remixicon/remixicon.dart';
@@ -83,8 +80,8 @@ class _SendOtpState extends State<SendOtp> {
                                           bColor: Colors.transparent,
 
                                           radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          fillColor: Color(0xffF8F8F8),
+                                          hintColor: const Color(0xff6B6B6B),
+                                          fillColor: const Color(0xffF8F8F8),
                                         ),
                                       
                                    
@@ -94,7 +91,7 @@ class _SendOtpState extends State<SendOtp> {
                                         gradientButton("Send Code",
                                             font: 16, txtColor: MyColors.white,
                                             ontap: () {
-                                         Get.to(ChangePassword());
+                                         Get.to(const ChangePassword());
                                         },
                                             width: 90,
                                             height: 5.5,

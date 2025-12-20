@@ -39,14 +39,14 @@ class _ContactUsPageState extends State<ContactUsPage> {
              DiamondMenuIcon(icon: Remix.arrow_left_s_line,clr: MyColors.primary,
                             clr1: MyColors.white,
                             ),
-          Spacer(),
+          const Spacer(),
             text_widget(
               "Contact us",
               fontSize: 19.5.sp,
               fontWeight: FontWeight.w600,
             ),
-          Spacer(),
-          CircleAvatar(
+          const Spacer(),
+          const CircleAvatar(
             backgroundColor: Colors.transparent,
           )
 
@@ -86,8 +86,8 @@ class _ContactUsPageState extends State<ContactUsPage> {
                                        
 
                                           radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          fillColor: Color(0xffF8F8F8),
+                                          hintColor: const Color(0xff6B6B6B),
+                                          fillColor: const Color(0xffF8F8F8),
                                         ),
                                         SizedBox(height: 2.h),
                                          text_widget("Email",
@@ -101,8 +101,8 @@ class _ContactUsPageState extends State<ContactUsPage> {
                                        
 
                                           radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          fillColor: Color(0xffF8F8F8),
+                                          hintColor: const Color(0xff6B6B6B),
+                                          fillColor: const Color(0xffF8F8F8),
                                         ),
                                         SizedBox(height: 2.h),
                                           text_widget("Phone",
@@ -116,8 +116,8 @@ class _ContactUsPageState extends State<ContactUsPage> {
                                        
 
                                           radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          fillColor: Color(0xffF8F8F8),
+                                          hintColor: const Color(0xff6B6B6B),
+                                          fillColor: const Color(0xffF8F8F8),
                                         ),
                                         SizedBox(height: 2.h),
                                            text_widget("Message",
@@ -132,8 +132,8 @@ class _ContactUsPageState extends State<ContactUsPage> {
                                        
 
                                           radius: 12,
-                                          hintColor: Color(0xff6B6B6B),
-                                          fillColor: Color(0xffF8F8F8),
+                                          hintColor: const Color(0xff6B6B6B),
+                                          fillColor: const Color(0xffF8F8F8),
                                         ),
                                         
                                         SizedBox(height: 5.h),

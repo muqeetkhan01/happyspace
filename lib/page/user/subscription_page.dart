@@ -14,7 +14,7 @@ class SubscriptionPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return  Scaffold(
-      backgroundColor: Color(0xffFFFFFF),
+      backgroundColor: const Color(0xffFFFFFF),
       body: SafeArea(
         bottom: false,
         child: Padding(
@@ -31,7 +31,7 @@ class SubscriptionPage extends StatelessWidget {
                 clr: MyColors.primary,
                 clr1: MyColors.white,
                 onPressed: () {
-                  Get.offAll(UserDrawer());
+                  Get.offAll(const UserDrawer());
                 },
               ),
                       SizedBox(
@@ -40,7 +40,7 @@ class SubscriptionPage extends StatelessWidget {
                       text_widget('Subscription Plan',
                                     fontSize: 18.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xff1E1E1E)),
+                                  color: const Color(0xff1E1E1E)),
                     ],
                   ),
                   SizedBox(
@@ -49,13 +49,13 @@ class SubscriptionPage extends StatelessWidget {
                   Container(
                     height: 11.h,
                     width: 100.w,
-                    padding: EdgeInsets.symmetric(
+                    padding: const EdgeInsets.symmetric(
                       horizontal: 15,
                       vertical: 8
                     ),
                     decoration: BoxDecoration(
                       border: Border.all(
-                      color: Color(0xffEAEAEA),
+                      color: const Color(0xffEAEAEA),
                       ),
                       borderRadius: BorderRadius.circular(12)
                     ),
@@ -68,12 +68,12 @@ class SubscriptionPage extends StatelessWidget {
                             text_widget('Plan 1',
                                     fontSize: 17.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xff1E1E1E)),
-                                  Spacer(),
+                                  color: const Color(0xff1E1E1E)),
+                                  const Spacer(),
                                   text_widget('\$12/mo',
                                     fontSize: 16.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xffFB0202)),
+                                  color: const Color(0xffFB0202)),
                           ],
                         ),
                         SizedBox(
@@ -82,7 +82,7 @@ class SubscriptionPage extends StatelessWidget {
                         text_widget('Lorem Ipsum is simply dummy text of the printing and \ntypesetting industry',
                                     fontSize: 12.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xff1E1E1E)),
+                                  color: const Color(0xff1E1E1E)),
                       ],
                     ),
                   ),
@@ -92,14 +92,14 @@ class SubscriptionPage extends StatelessWidget {
                   Container(
                     height: 11.h,
                     width: 100.w,
-                    padding: EdgeInsets.symmetric(
+                    padding: const EdgeInsets.symmetric(
                       horizontal: 15,
                       vertical: 8
                     ),
                     decoration: BoxDecoration(
-                      color: Color(0xffF8F8F8),
+                      color: const Color(0xffF8F8F8),
                       border: Border.all(
-                      color: Color(0xffFB0202),
+                      color: const Color(0xffFB0202),
                       ),
                       borderRadius: BorderRadius.circular(12)
                     ),
@@ -112,12 +112,12 @@ class SubscriptionPage extends StatelessWidget {
                             text_widget('Plan 2',
                                     fontSize: 17.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xff1E1E1E)),
-                                  Spacer(),
+                                  color: const Color(0xff1E1E1E)),
+                                  const Spacer(),
                                   text_widget('\$24/mo',
                                     fontSize: 16.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xffFB0202)),
+                                  color: const Color(0xffFB0202)),
                           ],
                         ),
                         SizedBox(
@@ -126,7 +126,7 @@ class SubscriptionPage extends StatelessWidget {
                         text_widget('Lorem Ipsum is simply dummy text of the printing and \ntypesetting industry',
                                     fontSize: 12.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xff1E1E1E)),
+                                  color: const Color(0xff1E1E1E)),
                       ],
                     ),
                   ),
@@ -136,13 +136,13 @@ class SubscriptionPage extends StatelessWidget {
                   Container(
                     height: 11.h,
                     width: 100.w,
-                    padding: EdgeInsets.symmetric(
+                    padding: const EdgeInsets.symmetric(
                       horizontal: 15,
                       vertical: 8
                     ),
                     decoration: BoxDecoration(
                       border: Border.all(
-                      color: Color(0xffEAEAEA),
+                      color: const Color(0xffEAEAEA),
                       ),
                       borderRadius: BorderRadius.circular(12)
                     ),
@@ -155,12 +155,12 @@ class SubscriptionPage extends StatelessWidget {
                             text_widget('Plan 3',
                                     fontSize: 17.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xff1E1E1E)),
-                                  Spacer(),
+                                  color: const Color(0xff1E1E1E)),
+                                  const Spacer(),
                                   text_widget('\$56/mo',
                                     fontSize: 16.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xffFB0202)),
+                                  color: const Color(0xffFB0202)),
                           ],
                         ),
                         SizedBox(
@@ -169,7 +169,7 @@ class SubscriptionPage extends StatelessWidget {
                         text_widget('Lorem Ipsum is simply dummy text of the printing and \ntypesetting industry',
                                     fontSize: 12.sp,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xff1E1E1E)),
+                                  color: const Color(0xff1E1E1E)),
                       ],
                     ),
                   ),

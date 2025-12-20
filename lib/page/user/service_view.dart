@@ -33,13 +33,13 @@ class _ServiceViewState extends State<ServiceView> {
                             DiamondMenuIcon(icon: Remix.arrow_left_s_line,clr: MyColors.primary,
                             clr1: MyColors.white,
                             ),
-                            Spacer(),
+                            const Spacer(),
                             text_widget(widget.title,
                             fontWeight: FontWeight.bold,
                             fontSize: 18.5.sp,
                             ),
                 
-                            Spacer(),
+                            const Spacer(),
                 
                            SizedBox(width: 8.w),
                             // SizedBox(width: 2.w,),
@@ -60,7 +60,7 @@ class _ServiceViewState extends State<ServiceView> {
                                         
                                          onPress(
                                           ontap: (){
-                                            Get.to(ServiceDetail());
+                                            Get.to(const ServiceDetail());
                                           },
                                            child: Padding(
                                             padding: const EdgeInsets.all(
@@ -69,7 +69,7 @@ class _ServiceViewState extends State<ServiceView> {
                                             child: 
                                             index==3||index==4?onPress(
                                               ontap: (){
-                                                Get.to(PlanEnd());
+                                                Get.to(const PlanEnd());
                                               },
                                               child: Image.asset("assets/images/prem.png",
                                               height: Get.height,
@@ -78,7 +78,7 @@ class _ServiceViewState extends State<ServiceView> {
                                             ):
                                             Container(
                                               decoration: BoxDecoration(
-                                                color: Color(0xffF8F8F8),
+                                                color: const Color(0xffF8F8F8),
                                                 borderRadius:
                                                     BorderRadius.circular(18),
                                               ),
@@ -88,7 +88,7 @@ class _ServiceViewState extends State<ServiceView> {
                                                   // Spacer(),
                                                   ClipRRect(
                                                     
-                                                      borderRadius:  BorderRadius.only(
+                                                      borderRadius:  const BorderRadius.only(
                                                         topLeft: Radius.circular(18),
                                                         topRight: Radius.circular(18),
                                                       ),
@@ -112,37 +112,37 @@ class _ServiceViewState extends State<ServiceView> {
                                                             CrossAxisAlignment
                                                                 .start,
                                                         children: [
-                                                          Spacer(),
+                                                          const Spacer(),
                                                           text_widget(
                                                             "Irene foks",
                                                             fontSize: 14.6.sp,
                                                             fontWeight:
                                                                 FontWeight.w600,
                                                           ),
-                                                          Spacer(),
+                                                          const Spacer(),
                                                           text_widget("Cleaner",
                                                           fontSize: 13.sp,
                                                           color: Colors.black54
                                                           ),
-                                                          Spacer(),
+                                                          const Spacer(),
                                                           Row(
                                                             children: [
                                                               Icon(Remix.star_fill,
-                                                              color: Color(0xffFFD040),
+                                                              color: const Color(0xffFFD040),
                                                               size: 1.3.h,
                                                               ),
                                                               SizedBox(width: 1.w),
                                                               text_widget("5.0",
                                                               fontSize: 12.5.sp,
                                                               ),
-                                                              Spacer(),
+                                                              const Spacer(),
                                                               text_widget("\$18/hr",
                                                               color: MyColors.primary,
                                                               fontSize: 15.sp,
                                                               ),
                                                             ],
                                                           ),
-                                                          Spacer(),
+                                                          const Spacer(),
                                                                                                       
                                                                                                       
                                                         ],

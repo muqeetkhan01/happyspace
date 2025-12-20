@@ -5,6 +5,8 @@ import 'package:responsive_sizer/responsive_sizer.dart';
 
 
 class DateTimeSelectorPage extends StatefulWidget {
+  const DateTimeSelectorPage({super.key});
+
   @override
   _DateTimeSelectorPageState createState() => _DateTimeSelectorPageState();
 }
@@ -24,8 +26,8 @@ class _DateTimeSelectorPageState extends State<DateTimeSelectorPage> {
 
   List<String> generateTimeSlots() {
     List<String> slots = [];
-    TimeOfDay start = TimeOfDay(hour: 10, minute: 0);
-    TimeOfDay end = TimeOfDay(hour: 21, minute: 0);
+    TimeOfDay start = const TimeOfDay(hour: 10, minute: 0);
+    TimeOfDay end = const TimeOfDay(hour: 21, minute: 0);
 
     while (start.hour < end.hour || (start.hour == end.hour && start.minute <= end.minute)) {
       final hour = start.hourOfPeriod == 0 ? 12 : start.hourOfPeriod;
@@ -72,13 +74,13 @@ class _DateTimeSelectorPageState extends State<DateTimeSelectorPage> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text("Set your time", style: GoogleFonts.plusJakartaSans(fontSize: 18, fontWeight: FontWeight.bold)),
-             SizedBox(height: 20),
+             const SizedBox(height: 20),
 
         Row(
           children: [
             GestureDetector(
               onTap: goToPreviousMonth,
-              child: Icon(Icons.chevron_left, size: 30),
+              child: const Icon(Icons.chevron_left, size: 30),
             ),
             Expanded(
               child: Center(
@@ -87,15 +89,15 @@ class _DateTimeSelectorPageState extends State<DateTimeSelectorPage> {
             ),
             GestureDetector(
               onTap: goToNextMonth,
-              child: Icon(Icons.chevron_right, size: 30),
+              child: const Icon(Icons.chevron_right, size: 30),
             ),
           ],
         ),
-        SizedBox(height: 20),
+        const SizedBox(height: 20),
         SizedBox(
           height: 80,
           child: ListView.builder(
-            padding: EdgeInsets.all(0),
+            padding: const EdgeInsets.all(0),
             scrollDirection: Axis.horizontal,
             itemCount: dates.length,
             itemBuilder: (context, index) {
@@ -117,7 +119,7 @@ class _DateTimeSelectorPageState extends State<DateTimeSelectorPage> {
                   opacity: isPast ? 0.3 : 1.0,
                   child: Container(
                     width: 14.w,
-                    margin: EdgeInsets.symmetric(horizontal: 6),
+                    margin: const EdgeInsets.symmetric(horizontal: 6),
                     // padding: EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                     decoration: BoxDecoration(
                       color: isSelected ? Colors.red : Colors.grey.shade200,
@@ -129,7 +131,7 @@ class _DateTimeSelectorPageState extends State<DateTimeSelectorPage> {
                         Text(
                           DateFormat.E().format(date).toUpperCase(),
                           style: GoogleFonts.plusJakartaSans(
-                            color: isSelected ? Colors.white : Color(0xff8C8C8C),
+                            color: isSelected ? Colors.white : const Color(0xff8C8C8C),
                             fontWeight: FontWeight.w400,
                           ),
                         ),
@@ -149,9 +151,9 @@ class _DateTimeSelectorPageState extends State<DateTimeSelectorPage> {
             },
           ),
         ),
-        SizedBox(height: 30),
+        const SizedBox(height: 30),
         Text("Time", style: GoogleFonts.plusJakartaSans(fontSize: 18, fontWeight: FontWeight.bold)),
-        SizedBox(height: 20),
+        const SizedBox(height: 20),
         SizedBox(
           height: 70,
           child: ListView.builder(
@@ -170,7 +172,7 @@ class _DateTimeSelectorPageState extends State<DateTimeSelectorPage> {
                 },
                 child: Container(
                     width: 14.w,
-                    margin: EdgeInsets.symmetric(horizontal: 6),
+                    margin: const EdgeInsets.symmetric(horizontal: 6),
                     // padding: EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                     decoration: BoxDecoration(
                       color: isSelected ? Colors.red : Colors.grey.shade200,
@@ -182,7 +184,7 @@ class _DateTimeSelectorPageState extends State<DateTimeSelectorPage> {
                         Text(
                           time.split(" ")[0],
                           style: GoogleFonts.plusJakartaSans(
-                            color: isSelected ? Colors.white : Color(0xff8C8C8C),
+                            color: isSelected ? Colors.white : const Color(0xff8C8C8C),
                             fontWeight: FontWeight.w400,
                           ),
                         ),

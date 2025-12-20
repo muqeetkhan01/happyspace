@@ -1,6 +1,8 @@
+import 'package:fancy_shimmer_image/fancy_shimmer_image.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:happyspace/config/colors.dart';
+import 'package:happyspace/controller/auth_controller.dart';
 import 'package:happyspace/page/chat/inbox_page.dart';
 import 'package:happyspace/page/service_provider/add_service.dart';
 import 'package:happyspace/page/service_provider/complete_word.dart';
@@ -44,25 +46,55 @@ class _VendorHomeState extends State<VendorHome> {
                             Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
+                                // text_widget(
+                                //   "Hello ${currentUser1!.name},",
+                                //   color: Colors.white,
+                                //   fontSize: 15.6.sp,
+                                // ),
+                                // SizedBox(height: 1.h),
                                 text_widget(
-                                  "Hello Franky,",
-                                  color: Colors.white,
-                                  fontSize: 15.6.sp,
-                                ),
-                                SizedBox(height: 1.h),
-
-                                text_widget(
-                                  "Hey, 👋 Franky",
+                                  "Hey, 👋  ${currentUser1!.name}",
                                   color: Colors.white,
                                   fontSize: 18.sp,
                                   fontWeight: FontWeight.bold,
                                 ),
                               ],
                             ),
-                            Spacer(),
-                            Image.asset("assets/icons/bell.png", height: 2.5.h),
+                            const Spacer(),
+                            InkWell(
+                              onTap: () {
+                                // Get.find<UserDrawerController>().closeDrawer();
+                                AuthController.to.logout();
+                              },
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(
+                                    horizontal: 8.0, vertical: 8),
+                                // margin: const EdgeInsets.all(18.0),
+                                decoration: BoxDecoration(
+                                  borderRadius: BorderRadius.circular(80),
+                                  border: Border.all(
+                                    color: MyColors.white,
+                                  ),
+                                ),
+                                child: const Icon(
+                                  Icons.logout_outlined,
+                                  color: Colors.white,
+                                ),
+                              ),
+                            ),
                             SizedBox(width: 2.w),
-                            Image.asset("assets/icons/dp.png", height: 5.h),
+                            currentUser1 != null &&
+                                    currentUser1!.imageUrl != null
+                                ? ClipRRect(
+                                    borderRadius: BorderRadius.circular(100),
+                                    child: FancyShimmerImage(
+                                      imageUrl: currentUser1!.imageUrl ?? "",
+                                      height: 5.h,
+                                      width: 5.h,
+                                    ),
+                                  )
+                                : Image.asset("assets/icons/dp.png",
+                                    height: 5.h),
                             // SizedBox(width: 2.w,),
                             // Image.asset("assets/icons/setting.png",height: 2.5.h,),
                           ],
@@ -73,7 +105,7 @@ class _VendorHomeState extends State<VendorHome> {
                   SizedBox(height: 2.h),
                   Expanded(
                     child: Container(
-                      decoration: BoxDecoration(
+                      decoration: const BoxDecoration(
                         color: Colors.white,
                         borderRadius: BorderRadius.only(
                           topLeft: Radius.circular(20),
@@ -87,10 +119,8 @@ class _VendorHomeState extends State<VendorHome> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               SizedBox(height: 4.h),
-
-                              Container(
+                              SizedBox(
                                 height: 47.h,
-
                                 child: GridView.count(
                                   crossAxisCount: 2, // 3 columns
                                   crossAxisSpacing: 8,
@@ -129,14 +159,16 @@ class _VendorHomeState extends State<VendorHome> {
                                         ? onPress(
                                             ontap: () {
                                               index == 2
-                                                  ? Get.to(InboxPageMobile1())
+                                                  ? Get.to(
+                                                      const InboxPageMobile1())
                                                   : index == 0
-                                                  ? Get.to(VendorServices())
-                                                  : index == 1
-                                                  ? Get.to(AddService())
-                                                  : Get.to(CompleteWorkPage());
-                                              
-                                              
+                                                      ? Get.to(
+                                                          const VendorServices())
+                                                      : index == 1
+                                                          ? Get.to(
+                                                              const AddService())
+                                                          : Get.to(
+                                                              const CompleteWorkPage());
                                             },
                                             child: Padding(
                                               padding: const EdgeInsets.all(
@@ -144,19 +176,19 @@ class _VendorHomeState extends State<VendorHome> {
                                               ),
                                               child: Container(
                                                 decoration: BoxDecoration(
-                                                  color: Color(0xffF8F8F8),
+                                                  color:
+                                                      const Color(0xffF8F8F8),
                                                   borderRadius:
                                                       BorderRadius.circular(18),
                                                 ),
                                                 child: Column(
                                                   children: [
-                                                    Spacer(),
+                                                    const Spacer(),
                                                     Image.asset(
                                                       imgs[index],
                                                       height: 12.h,
                                                     ),
-                                                    Spacer(),
-
+                                                    const Spacer(),
                                                     Expanded(
                                                       child: Column(
                                                         mainAxisSize:
@@ -165,18 +197,18 @@ class _VendorHomeState extends State<VendorHome> {
                                                             CrossAxisAlignment
                                                                 .start,
                                                         children: [
-                                                          Spacer(),
+                                                          const Spacer(),
                                                           text_widget(
                                                             txt[index],
                                                             fontSize: 14.6.sp,
                                                             fontWeight:
                                                                 FontWeight.w600,
                                                           ),
-                                                          Spacer(),
+                                                          const Spacer(),
                                                         ],
                                                       ),
                                                     ),
-                                                    Spacer(),
+                                                    const Spacer(),
                                                   ],
                                                 ),
                                               ),
@@ -194,7 +226,8 @@ class _VendorHomeState extends State<VendorHome> {
                                               ),
                                               child: Container(
                                                 decoration: BoxDecoration(
-                                                  color: Color(0xffF8F8F8),
+                                                  color:
+                                                      const Color(0xffF8F8F8),
                                                   borderRadius:
                                                       BorderRadius.circular(18),
                                                 ),
@@ -204,7 +237,6 @@ class _VendorHomeState extends State<VendorHome> {
                                                       imgs1[index],
                                                       height: 12.h,
                                                     ),
-
                                                     Expanded(
                                                       child: Column(
                                                         mainAxisSize:
@@ -213,14 +245,14 @@ class _VendorHomeState extends State<VendorHome> {
                                                             CrossAxisAlignment
                                                                 .start,
                                                         children: [
-                                                          Spacer(),
+                                                          const Spacer(),
                                                           text_widget(
                                                             txt1[index],
                                                             fontSize: 14.6.sp,
                                                             fontWeight:
                                                                 FontWeight.w600,
                                                           ),
-                                                          Spacer(),
+                                                          const Spacer(),
                                                         ],
                                                       ),
                                                     ),
@@ -239,10 +271,10 @@ class _VendorHomeState extends State<VendorHome> {
                                     "Quick Notifications",
                                     fontWeight: FontWeight.w600,
                                   ),
-                                  Spacer(),
+                                  const Spacer(),
                                   onPress(
-                                    ontap: (){
-                                      Get.to(QuickNotificationPage());
+                                    ontap: () {
+                                      Get.to(const QuickNotificationPage());
                                     },
                                     child: text_widget(
                                       "See All",
@@ -259,7 +291,7 @@ class _VendorHomeState extends State<VendorHome> {
                                   padding: const EdgeInsets.only(bottom: 14.0),
                                   child: Container(
                                     decoration: BoxDecoration(
-                                      color: Color(0xffF8F8F8),
+                                      color: const Color(0xffF8F8F8),
                                       borderRadius: BorderRadius.circular(10),
                                     ),
                                     child: Padding(
@@ -302,7 +334,7 @@ class _VendorHomeState extends State<VendorHome> {
                                               ),
                                             ],
                                           ),
-                                          Spacer(),
+                                          const Spacer(),
                                           Image.asset(
                                             "assets/icons/arr.png",
                                             height: 3.h,

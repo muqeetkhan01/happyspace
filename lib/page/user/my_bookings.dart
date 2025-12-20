@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:happyspace/config/colors.dart';
 import 'package:happyspace/page/chat/chat_page.dart';
-import 'package:happyspace/page/user/service_Detail.dart';
 import 'package:happyspace/widget/custom_button.dart';
 import 'package:happyspace/widget/diamond.dart';
 import 'package:happyspace/widget/txt_widget.dart';

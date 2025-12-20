@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "466910103038",
+    "project_id": "happyspace-app",
+    "storage_bucket": "happyspace-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466910103038:android:151ec1d813b8b6025eecaf",
+        "android_client_info": {
+          "package_name": "com.techdot.happyspace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAY-ucIK2xI-wpFrt5NuPHy45I0KII5CeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

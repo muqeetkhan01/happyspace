@@ -15,7 +15,7 @@ class QuickNotificationPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xffFFFFFF),
+      backgroundColor: const Color(0xffFFFFFF),
         appBar: AppBar(
           foregroundColor: Colors.white,
           surfaceTintColor: Colors.white,
@@ -32,13 +32,13 @@ class QuickNotificationPage extends StatelessWidget {
                   Get.back();
                 },
               ),
-              Spacer(),
+              const Spacer(),
               text_widget(
                 "Quick Notification",
                 fontSize: 19.5.sp,
                 fontWeight: FontWeight.w600,
               ),
-              Spacer(),
+              const Spacer(),
               //  PopupMenuButton<String>(
               //       color: MyColors.white,
               //       offset: Offset(2, 40),
@@ -77,12 +77,12 @@ class QuickNotificationPage extends StatelessWidget {
                   Container(
                     // height: 22.h,
                     width: 100.w,
-                    padding: EdgeInsets.symmetric(
+                    padding: const EdgeInsets.symmetric(
                       horizontal: 20,
                       vertical: 15
                     ),
                     decoration: BoxDecoration(
-                      color: Color(0xffF8F8F8),
+                      color: const Color(0xffF8F8F8),
                       borderRadius: BorderRadius.circular(20)
                     ),
                     child: Column(
@@ -102,14 +102,14 @@ class QuickNotificationPage extends StatelessWidget {
                           text_widget('Terry Peterson',
                                         fontSize: 15.sp,
                                       fontWeight: FontWeight.bold,
-                                      color: Color(0xff1E1E1E)),
-                                      SizedBox(
+                                      color: const Color(0xff1E1E1E)),
+                                      const SizedBox(
                                         height: 3,
                                       ),
                                       text_widget('15 January 2022  |  11:00 AM',
                                         fontSize: 14.sp,
                                       fontWeight: FontWeight.w500,
-                                      color: Color(0xffC5C5C5)),
+                                      color: const Color(0xffC5C5C5)),
                         ],
                       ),
                           ],
@@ -120,34 +120,34 @@ class QuickNotificationPage extends StatelessWidget {
                         text_widget('Clean',
                                         fontSize: 13.4.sp,
                                       fontWeight: FontWeight.bold,
-                                      color: Color(0xffFB0202)),
-                                      SizedBox(
+                                      color: const Color(0xffFB0202)),
+                                      const SizedBox(
                                         height: 2,
                                       ),
                                       text_widget('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.',
                                         fontSize: 14.sp,
                                       fontWeight: FontWeight.w500,
                                       textAlign: TextAlign.start,
-                                      color: Color(0xffB5B5BB)),
+                                      color: const Color(0xffB5B5BB)),
                                       SizedBox(
                                         height: 1.5.h,
                                       ),
                                       onPress(
                                         ontap: (){
-                                   Get.to(ChatScreenView1(isBot: true));
+                                   Get.to(const ChatScreenView1(isBot: true));
                                         },
                                         child: Container(
                                           height: 4.4.h,
                                           width: 100.w,
                                           alignment: Alignment.center,
                                           decoration: BoxDecoration(
-                                            color: Color(0xffFB0202),
+                                            color: const Color(0xffFB0202),
                                             borderRadius: BorderRadius.circular(22)
                                           ),
                                           child:text_widget('Chat',
                                           fontSize: 15.sp,
                                         fontWeight: FontWeight.bold,
-                                        color: Color(0xffFFFFFF)),
+                                        color: const Color(0xffFFFFFF)),
                                         ),
                                       ),
                                        SizedBox(
@@ -162,12 +162,12 @@ class QuickNotificationPage extends StatelessWidget {
                Container(
                     // height: 22.h,
                     width: 100.w,
-                    padding: EdgeInsets.symmetric(
+                    padding: const EdgeInsets.symmetric(
                       horizontal: 20,
                       vertical: 15
                     ),
                     decoration: BoxDecoration(
-                      color: Color(0xffF8F8F8),
+                      color: const Color(0xffF8F8F8),
                       borderRadius: BorderRadius.circular(20)
                     ),
                     child: Column(
@@ -187,14 +187,14 @@ class QuickNotificationPage extends StatelessWidget {
                           text_widget('Terry Peterson',
                                         fontSize: 15.sp,
                                       fontWeight: FontWeight.bold,
-                                      color: Color(0xff1E1E1E)),
-                                      SizedBox(
+                                      color: const Color(0xff1E1E1E)),
+                                      const SizedBox(
                                         height: 3,
                                       ),
                                       text_widget('15 January 2022  |  11:00 AM',
                                         fontSize: 14.sp,
                                       fontWeight: FontWeight.w500,
-                                      color: Color(0xffC5C5C5)),
+                                      color: const Color(0xffC5C5C5)),
                         ],
                       ),
                           ],
@@ -205,34 +205,34 @@ class QuickNotificationPage extends StatelessWidget {
                         text_widget('Clean',
                                         fontSize: 13.4.sp,
                                       fontWeight: FontWeight.bold,
-                                      color: Color(0xffFB0202)),
-                                      SizedBox(
+                                      color: const Color(0xffFB0202)),
+                                      const SizedBox(
                                         height: 2,
                                       ),
                                       text_widget('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.',
                                         fontSize: 14.sp,
                                       fontWeight: FontWeight.w500,
                                       textAlign: TextAlign.start,
-                                      color: Color(0xffB5B5BB)),
+                                      color: const Color(0xffB5B5BB)),
                                       SizedBox(
                                         height: 1.5.h,
                                       ),
                                         onPress(
                                         ontap: (){
-                                      Get.to(ChatScreenView1(isBot: true));
+                                      Get.to(const ChatScreenView1(isBot: true));
                                         },
                                         child: Container(
                                           height: 4.4.h,
                                           width: 100.w,
                                           alignment: Alignment.center,
                                           decoration: BoxDecoration(
-                                            color: Color(0xffFB0202),
+                                            color: const Color(0xffFB0202),
                                             borderRadius: BorderRadius.circular(22)
                                           ),
                                           child:text_widget('Chat',
                                           fontSize: 15.sp,
                                         fontWeight: FontWeight.bold,
-                                        color: Color(0xffFFFFFF)),
+                                        color: const Color(0xffFFFFFF)),
                                         ),
                                       ),
                                                       SizedBox(
